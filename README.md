@@ -161,11 +161,11 @@ A smart tourism web app that finds places, draws routes and chats with an LLM.
 
 ---
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TranTai35/TranTai35/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TranTai35/TranTai35/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/TranTai35/TranTai35/pacman-output/pacman-contribution-graph.svg?game=pacman" width="100%">
-</picture>
+<div align="center">
+
+<img alt="pacman contribution graph" src="https://raw.githubusercontent.com/TranTai35/TranTai35/pacman-output/pacman-contribution-graph.svg" width="100%">
+
+</div>
 
 ---
 
