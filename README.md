@@ -161,14 +161,11 @@ A smart tourism web app that finds places, draws routes and chats with an LLM.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Contributions
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TranTai35&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TranTai35&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TranTai35&theme=tokyonight&hide_border=true" />
+<img src="assets/contributions-pacman.svg" alt="Pac-Man eating GitHub contributions" width="100%" />
 
 </div>
 
