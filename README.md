@@ -183,5 +183,4 @@ A smart tourism web app that finds places, draws routes and chats with an LLM.
 
 <div align="center">
   <img src="assets/snorlax.gif" alt="Sleeping Snorlax" width="100" />
-  <img src="assets/eevee.gif" alt="Eevee with a flower crown" width="100" />
 </div>
