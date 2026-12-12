@@ -161,26 +161,6 @@ A smart tourism web app that finds places, draws routes and chats with an LLM.
 
 ---
 
-## 🟡 Pac-Man
-
-<div align="center">
-
-<img src="assets/pacman.gif" alt="Pac-Man eating pellets" width="100%" />
-
-</div>
-
----
-
-## 📊 Contributions
-
-<div align="center">
-
-<img src="assets/contributions.svg" alt="GitHub contributions graph" width="100%" />
-
-</div>
-
----
-
 ## 📫 Connect
 
 <div align="center">
