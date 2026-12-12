@@ -180,3 +180,7 @@ A smart tourism web app that finds places, draws routes and chats with an LLM.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1F6FEB&height=100&section=footer" width="100%" />
 
 </div>
+
+<div align="right">
+  <img src="assets/snorlax.gif" alt="Sleeping Snorlax" width="100" />
+</div>
