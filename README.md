@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Tai!+%F0%9F%91%8B;Computer+Science+Student;Java+%7C+Python+%7C+Unity+%7C+IoT" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Tai!+%F0%9F%91%8B;Computer+Science+Student;Game+%7C+Web+%7C+App+Development" alt="Typing introduction" />
 
 <p>
   <img src="https://img.shields.io/badge/University%20of%20Science-VNU--HCM-0A66C2?style=for-the-badge&logo=googlescholar&logoColor=white" />
@@ -16,14 +16,12 @@
 ## 👨‍💻 About Me
 
 - 🎓 Student at the **University of Science, VNU-HCM**
-- 🧩 I like building things that run end to end: desktop apps, games, AI search and logic solvers, and IoT systems
-- 🛠️ Recent work: a Java Swing chat system, an ESP32 + MQTT smart drainage monitor, and puzzle-solving AI in Python
+- 📚 I am learning **game**, **web** and **app** development, and I learn by building complete projects
+- 🔎 Along the way I also work on AI search, logic solvers and IoT
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages**
+## 💻 Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -34,26 +32,41 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Frameworks & Libraries**
+---
 
-![Java Swing](https://img.shields.io/badge/Swing%20%2B%20FlatLaf-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-2E7D32?style=flat-square&logo=python&logoColor=white)
-![Ursina](https://img.shields.io/badge/Ursina%20Engine-6A1B9A?style=flat-square&logo=python&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+## 🎯 What I Am Learning
 
-**IoT, Data & Tools**
+<table>
+<tr>
+<td width="33%" valign="top">
 
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+### 🎮 Game
+
+- Building 2D and 3D games in **Unity** with **C#** and DOTween animations
+- Making games in Python with **Pygame** and **Ursina**
+- Game AI: **BFS, IDS, UCS, A\*** search and a **DPLL SAT solver**
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 Web
+
+- **HTML, CSS and JavaScript** for the front end
+- **Flask** and **Streamlit** for web apps and dashboards
+- **Firebase**, **MySQL** and **SQLite** for data, plus maps with **Folium**
+
+</td>
+<td width="33%" valign="top">
+
+### 🖥️ App
+
+- Desktop apps with **Java Swing** and **FlatLaf**
+- **Maven** projects, MySQL databases and team work with Git and pull requests
+- IoT with **ESP32** and **MQTT**
+
+</td>
+</tr>
+</table>
 
 ---
 
