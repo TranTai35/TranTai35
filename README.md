@@ -21,63 +21,54 @@
 
 ---
 
-## 🧭 What I Build
+## 🔍 Professional Focus
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎮 Games
-Gameplay, player mechanics and level systems, from 2D puzzles to 3D scenes.
-
-<sub><b>Unity · C# · DOTween · Pygame · Ursina</b></sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌐 Web
-Web apps and live dashboards with charts, maps and remote control.
-
-<sub><b>HTML · CSS · JavaScript · Flask · Streamlit · Firebase</b></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🖥️ Apps
-Desktop apps built on clean OOP design, reusable components and real databases.
-
-<sub><b>Java Swing · FlatLaf · Maven · MySQL · SQLite</b></sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧠 Smart Systems
-AI that plays and solves puzzles, plus IoT devices that talk to the web.
-
-<sub><b>BFS · A* · DPLL SAT · LLM (Ollama) · ESP32 · MQTT</b></sub>
-
-</td>
-</tr>
-</table>
+- 🎮 **Game Development:** Building game logic, player mechanics and level systems with **C#** and **Unity**, and making games in Python with **Pygame** and **Ursina**.
+- 🌐 **Web Development:** Building web apps and dashboards with **HTML, CSS, JavaScript**, **Flask** and **Streamlit**, connected to databases and maps.
+- 🖥️ **App Development:** Building desktop apps with **Java Swing** using solid Object-Oriented Programming (OOP) and Data Structures & Algorithms (DSA).
+- 🤖 **AI & IoT:** Applying search algorithms (BFS, A\*), SAT solvers and LLMs to games and apps, and connecting devices with **ESP32** and **MQTT**.
 
 ---
 
-## 🧰 Toolbox
+## 🛠️ Technical Arsenal
 
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?perline=8&i=cs,java,cpp,py,js,html,css,mysql" />
-
-**Engines, Frameworks & Data**<br/>
-<img src="https://skillicons.dev/icons?perline=8&i=unity,flask,firebase,mysql,sqlite,maven" />
-
-**Hardware & Tools**<br/>
-<img src="https://skillicons.dev/icons?perline=8&i=arduino,git,github,vscode" />
-
-</div>
+<table>
+<tr><th>Category</th><th>Technologies</th></tr>
+<tr><td>💻 <b>Languages</b></td><td>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</td></tr>
+<tr><td>🎮 <b>Game Dev</b></td><td>
+<img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
+<img src="https://img.shields.io/badge/Pygame-2E7D32?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Ursina-6A1B9A?style=flat-square&logo=python&logoColor=white" />
+</td></tr>
+<tr><td>🌐 <b>Web Technologies</b></td><td>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+</td></tr>
+<tr><td>🖥️ <b>App & Data</b></td><td>
+<img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+</td></tr>
+<tr><td>📡 <b>IoT</b></td><td>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" />
+</td></tr>
+<tr><td>⚙️ <b>Tools & Version Control</b></td><td>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</td></tr>
+</table>
 
 ---
 
